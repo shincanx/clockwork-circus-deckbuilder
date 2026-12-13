@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockwork Circus — a roguelike deckbuilder</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #170b24; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+  #game { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+<canvas id="game" aria-label="The Clockwork Circus: a roguelike deckbuilder. Click cards to play them, click enemies to target, press E to end your turn, D to view your deck."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite">The Clockwork Circus — raise the curtain to start your run.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
